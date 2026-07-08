@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi Portfolio - Desarrollador Backend</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+</head>
+
+<body>
+
+    <!--Barra de navegación-->
+    <nav class="navbar">
+        <div class="nav-logo">Juan Manuel Figueroa</div>
+        <ul class="nav-links">
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+
+    <!--Hero Section: Presentación principal-->
+    <section id="hero">
+        <div class="hero-content">
+            <p class="saludo">¡Hola! Soy</p>
+            <h1 class="nombre">Juan Manuel Figueroa</h1>
+            <h2 class="titulo">Desarrollador Backend</h2>
+            <p class="descripcion">Construyo APIs robustas, automatizo procesos y diseño 
+        arquitecturas que escalan. Apasionado por el código limpio 
+        y las soluciones eficientes.
+        </p>
+        <div class="hero-botones">
+            <a href="#proyectos" class="boton-primario">Ver mis proyectos</a>
+            <a href="#contacto" class="boton-secundario">Contáctame</a>
+        </div>
+        </div>
+        <div class="hero-imagen">
+            <div class="tech-orbit" id="techOrbit"></div>
+        </div>
+    </section>
+
+
+    <!-- Seccion sobre mí-->
+     <section id="sobre-mi">
+        <div class="contenedor">
+            <h2 class="titulo-seccion">Sobre mí</h2>
+            <div class="sobre-mi-grid">
+                <div class="sobre-mi-texto">
+                    <p>
+                    Soy desarrollador backend con enfoque en Python. Me especializo 
+                    en construir APIs RESTful, trabajar con bases de datos y 
+                    automatizar tareas con scripts.
+                    </p>
+                    <p>
+                    Cuando no estoy programando, estoy aprendiendo nuevas 
+                    tecnologías o contribuyendo a proyectos open source.  
+                    </p>
+                </div>
+            <div class="sobre-mi-datos">
+                <div class="dato">
+                    <span class="dato-numero">3+</span>
+                    <span class="dato-label">Proyectos completados</span>
+                </div>
+                <div class="dato">
+                    <span class="dato-numero">2+</span>
+                    <span class="dato-label">Años programando</span>
+                </div>
+              </div>
+            </div>
+        </div>
+     </section>
+
+
+     <!-- Seccion habilidades-->
+      <section id="habilidades">
+        <div class="contenedor">
+            <h2 class="titulo-seccion">Habilidades</h2>
+            <div class="habilidades-grid">
+
+                <div class="habilidad-categoria">
+                    <h3>Lenguajes</h3>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">SQL</span>
+                    </div>
+                </div>
+
+                <div class="habilidad-categoria">
+                    <h3>Frameworks</h3>
+                    <div class="tags">
+                        <span class="tag">Django</span>
+                        <span class="tag">Flask</span>
+                        <span class="tag">FastAPI</span>
+                    </div>
+                </div>
+
+                 <div class="habilidad-categoria">
+                    <h3>Base de datos</h3>
+                    <div class="tags">
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                </div>
+
+                <div class="habilidad-categoria">
+                    <h3>Herramientas</h3>
+                    <div class="tags">
+                        <span class="tag">Git</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">Notion</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+      </section>
+
+      <!-- Seccion proyectos -->
+       <section id="proyectos">
+        <div class="contenedor">
+            <h2 class="titulo-seccion">Proyectos</h2>
+            <div class="proyectos-grid">
+
+                <!--Proyecto 1-->
+                <div class="tarjeta-proyecto">
+                    <div class="proyecto-header">
+                        <span class="proyecto-icono">🔌</span>
+                        <div class="proyecto-links">
+                            <a href="#" target="_blank">Github</a>
+                        </div>
+                    </div>
+                    <h3 class="proyecto-titulo">API REST con FastAPI</h3>
+                    <p class="proyecto-descripcion">
+                         API para gestión de usuarios con autenticación JWT, 
+                        documentación automática con Swagger y base de datos PostgreSQL.
+                    </p>
+                    <div class="proyecto-tecnologias">
+                        <span class="tag-proyecto">Python</span>
+                        <span class="tag-proyecto">FastAPI</span>
+                        <span class="tag-proyecto">PostgreSQL</span>
+                    </div>
+                </div>
+                <!--Proyecto 2-->
+                <div class="tarjeta-proyecto">
+                    <div class="proyecto-header">
+                        <span class="proyecto-icono">🤖</span>
+                        <div class="proyecto-links">
+                            <a href="#" target="_blank">Github</a>
+                        </div>
+                    </div>
+                    <h3 class="proyecto-titulo">Script de automatización</h3>
+                    <p class="proyecto-descripcion">
+                         Script que extrae datos de múltiples fuentes, los procesa 
+                        y genera reportes en PDF de forma automática.
+                    </p>
+                    <div class="proyecto-tecnologias">
+                        <span class="tag-proyecto">Python</span>
+                        <span class="tag-proyecto">Pandas</span>
+                        <span class="tag-proyecto">Reportlab</span>
+                    </div>
+                </div>
+
+                 <!--Proyecto 3-->
+                <div class="tarjeta-proyecto">
+                    <div class="proyecto-header">
+                        <span class="proyecto-icono">📦</span>
+                        <div class="proyecto-links">
+                            <a href="#" target="_blank">Github</a>
+                        </div>
+                    </div>
+                    <h3 class="proyecto-titulo">CLI Tool</h3>
+                    <p class="proyecto-descripcion">
+                         Herramienta de línea de comandos para gestionar tareas 
+                        del día a día como desarrollador, con persistencia en JSON.
+                    </p>
+                    <div class="proyecto-tecnologias">
+                        <span class="tag-proyecto">Python</span>
+                        <span class="tag-proyecto">Click</span>
+                        <span class="tag-proyecto">JSON</span>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+       </section>
+
+
+
+       <!-- Seccion contacto-->
+
+       <section id="contacto">
+        <div class="contenedor">
+            <h2 class="titulo-seccion">Contacto</h2>
+            <p class="contacto-descripcion">
+                 ¿Tienes un proyecto en mente o quieres hablar sobre oportunidades? 
+                 Escríbeme.
+            </p>
+            <div class="contacto-links">
+                <div class="contacto-item" id="copiarCorreo" onclick="copiarCorreo()">
+                    📧 juanmanuelfigueroavalencia@gmail.com
+                    <span class="copiar-label" id="copiarLabel">copiar</span>
+                </div>
+                <a href="https://github.com/figue22" target="_blank" class="contacto-item">
+                    🐱 GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/juan-manuel-figueroa-valencia-039702419/" target="_blank" class="contacto-item">
+                    💼 LinkedIn
+                </a>
+            </div>
+        </div>
+       </section>
+
+       <!-- Footer -->
+        <footer>
+            <p>Hecho con 🐍 Python en el corazón - 2026</p>
+        </footer>
+
+        <script src="js/main.js"></script>
+
+
+</body>
+</html>
