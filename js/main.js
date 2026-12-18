@@ -141,10 +141,16 @@ const tecnologias = [
 ];
 
 const contenedor = document.getElementById('techOrbit');
-const RADIO = 120;
 
 function obtenerCentroOrbita() {
     return contenedor.clientWidth / 2;
+}
+
+function obtenerRadioOrbita(mitadIcono) {
+    const centro = obtenerCentroOrbita();
+    const radioIdeal = centro * 0.76;
+    const radioMaximo = centro - mitadIcono - 4;
+    return Math.max(58, Math.min(radioIdeal, radioMaximo));
 }
 
 tecnologias.forEach((tech, indice) => {
@@ -168,7 +174,7 @@ tecnologias.forEach((tech, indice) => {
     function animar() {
         const centro = obtenerCentroOrbita();
         const mitad = obtenerTamanoIcono() / 2;
-        const radio = Math.max(70, Math.min(RADIO, centro - mitad - 6));
+        const radio = obtenerRadioOrbita(mitad);
         angulo += 0.22;
         const rad = (angulo * Math.PI) / 180;
         const x = centro + radio * Math.cos(rad) - mitad;
@@ -187,7 +193,7 @@ tecnologias.forEach((tech, indice) => {
     function posicionarEstatico() {
         const centro = obtenerCentroOrbita();
         const mitad = obtenerTamanoIcono() / 2;
-        const radio = Math.max(70, Math.min(RADIO, centro - mitad - 6));
+        const radio = obtenerRadioOrbita(mitad);
         const rad = (angulo * Math.PI) / 180;
         elemento.style.left = (centro + radio * Math.cos(rad) - mitad) + 'px';
         elemento.style.top = (centro + radio * Math.sin(rad) - mitad) + 'px';
