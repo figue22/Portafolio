@@ -1,87 +1,90 @@
-<!DOCTYPE html>
-
+﻿<!DOCTYPE html>
 <html lang="es">
-
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Mi Portfolio - Desarrollador Backend</title>
-
+    <meta name="theme-color" content="#0d1117">
+    <meta name="description" content="Portafolio de Juan Manuel Figueroa, desarrollador backend con enfoque en Python, APIs REST e Inteligencia Artificial.">
+    <title>Juan Manuel Figueroa | Desarrollador Backend</title>
     <link rel="stylesheet" href="css/estilos.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-
 </head>
-
 <body>
 
-    <!--Barra de navegación-->
+    <!-- Barra de navegación -->
     <nav class="navbar">
-        <div class="nav-logo">Juan Manuel Figueroa</div>
-        <ul class="nav-links">
+        <a class="nav-logo" href="#hero" aria-label="Ir al inicio">Juan Manuel Figueroa</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links" id="navMenu">
             <li><a href="#sobre-mi">Sobre mí</a></li>
             <li><a href="#habilidades">Habilidades</a></li>
             <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#certificados">Certificados</a></li>
             <li><a href="#contacto">Contacto</a></li>
         </ul>
     </nav>
 
-
-    <!--Hero Section: Presentación principal-->
+    <!-- Hero Section: Presentación principal -->
     <section id="hero">
-        <div class="hero-content">
+        <div class="hero-contenido">
             <p class="saludo">¡Hola! Soy</p>
-            <h1 class="nombre">Juan Manuel Figueroa</h1>
+            <h1 class="nombre">Juan Manuel <span class="nombre-acento">Figueroa</span></h1>
             <h2 class="titulo">Desarrollador Backend</h2>
-            <p class="descripcion">Construyo APIs robustas, automatizo procesos y diseño 
-        arquitecturas que escalan. Apasionado por el código limpio 
-        y las soluciones eficientes.
-        </p>
-        <div class="hero-botones">
-            <a href="#proyectos" class="boton-primario">Ver mis proyectos</a>
-            <a href="#contacto" class="boton-secundario">Contáctame</a>
-        </div>
+            <p class="descripcion">
+                Estudiante de último semestre de Ingeniería de Sistemas y Computación, con enfoque en desarrollo
+                Backend e Inteligencia Artificial. Construyo APIs REST, integro bases de datos y desarrollo
+                soluciones con tecnologías como Python, FastAPI, Node.js y NestJS.
+            </p>
+            <div class="hero-botones">
+                <a href="#proyectos" class="boton-primario">Ver mis proyectos</a>
+                <a href="cv/Hoja_de_vida_Juan_Manuel_Figueroa.pdf" class="boton-secundario" target="_blank" rel="noopener">Descargar CV</a>
+                <a href="#contacto" class="boton-secundario">Contáctame</a>
+            </div>
         </div>
         <div class="hero-imagen">
+            <p class="orbit-kicker">Stack principal</p>
             <div class="tech-orbit" id="techOrbit"></div>
         </div>
     </section>
 
-
-    <!-- Seccion sobre mí-->
-     <section id="sobre-mi">
+    <!-- Sección sobre mí -->
+    <section id="sobre-mi">
         <div class="contenedor">
             <h2 class="titulo-seccion">Sobre mí</h2>
             <div class="sobre-mi-grid">
                 <div class="sobre-mi-texto">
                     <p>
-                    Soy desarrollador backend con enfoque en Python. Me especializo 
-                    en construir APIs RESTful, trabajar con bases de datos y 
-                    automatizar tareas con scripts.
+                        Soy estudiante de último semestre de Ingeniería de Sistemas y Computación, próximo a iniciar
+                        mi práctica profesional. Me enfoco en desarrollo Backend e Inteligencia Artificial, con
+                        conocimientos en Python, desarrollo de APIs REST, bases de datos y manejo de agentes de IA
+                        para aplicar SDD.
                     </p>
                     <p>
-                    Cuando no estoy programando, estoy aprendiendo nuevas 
-                    tecnologías o contribuyendo a proyectos open source.  
+                        He desarrollado proyectos académicos, personales y soluciones web para clientes reales.
+                        Me caracterizo por mi capacidad de aprendizaje autónomo, resolución de problemas y
+                        adaptabilidad, con interés en aportar soluciones innovadoras en equipos de desarrollo.
                     </p>
                 </div>
-            <div class="sobre-mi-datos">
-                <div class="dato">
-                    <span class="dato-numero">3+</span>
-                    <span class="dato-label">Proyectos completados</span>
+                <div class="sobre-mi-datos">
+                    <div class="dato">
+                        <span class="dato-numero">3+</span>
+                        <span class="dato-label">Proyectos completados</span>
+                    </div>
+                    <div class="dato">
+                        <span class="dato-numero">2+</span>
+                        <span class="dato-label">Años programando</span>
+                    </div>
                 </div>
-                <div class="dato">
-                    <span class="dato-numero">2+</span>
-                    <span class="dato-label">Años programando</span>
-                </div>
-              </div>
             </div>
         </div>
-     </section>
+    </section>
 
-
-     <!-- Seccion habilidades-->
-      <section id="habilidades">
+    <!-- Sección habilidades -->
+    <section id="habilidades">
         <div class="contenedor">
             <h2 class="titulo-seccion">Habilidades</h2>
             <div class="habilidades-grid">
@@ -90,25 +93,50 @@
                     <h3>Lenguajes</h3>
                     <div class="tags">
                         <span class="tag">Python</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">TypeScript</span>
                         <span class="tag">SQL</span>
                     </div>
                 </div>
 
                 <div class="habilidad-categoria">
-                    <h3>Frameworks</h3>
+                    <h3>Frontend</h3>
                     <div class="tags">
-                        <span class="tag">Django</span>
-                        <span class="tag">Flask</span>
-                        <span class="tag">FastAPI</span>
+                        <span class="tag">React</span>
+                        <span class="tag">Next.js</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Tailwind CSS</span>
                     </div>
                 </div>
 
-                 <div class="habilidad-categoria">
-                    <h3>Base de datos</h3>
+                <div class="habilidad-categoria">
+                    <h3>Backend</h3>
+                    <div class="tags">
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">NestJS</span>
+                        <span class="tag">Express.js</span>
+                        <span class="tag">APIs REST</span>
+                    </div>
+                </div>
+
+                <div class="habilidad-categoria">
+                    <h3>Bases de datos</h3>
                     <div class="tags">
                         <span class="tag">PostgreSQL</span>
                         <span class="tag">MySQL</span>
+                        <span class="tag">Oracle</span>
                         <span class="tag">MongoDB</span>
+                    </div>
+                </div>
+
+                <div class="habilidad-categoria">
+                    <h3>Cloud y DevOps</h3>
+                    <div class="tags">
+                        <span class="tag">Docker</span>
+                        <span class="tag">Vercel</span>
+                        <span class="tag">Neon</span>
                     </div>
                 </div>
 
@@ -116,137 +144,261 @@
                     <h3>Herramientas</h3>
                     <div class="tags">
                         <span class="tag">Git</span>
-                        <span class="tag">Docker</span>
-                        <span class="tag">Notion</span>
+                        <span class="tag">GitHub</span>
+                        <span class="tag">OpenCode</span>
+                    </div>
+                </div>
+
+                <div class="habilidad-categoria">
+                    <h3>Metodologías</h3>
+                    <div class="tags">
+                        <span class="tag">SDD (Spec-Driven Development)</span>
                     </div>
                 </div>
 
             </div>
         </div>
-      </section>
+    </section>
 
-      <!-- Seccion proyectos -->
-       <section id="proyectos">
+    <!-- Sección proyectos -->
+        <!-- Sección proyectos -->
+    <section id="proyectos">
         <div class="contenedor">
             <h2 class="titulo-seccion">Proyectos</h2>
             <div class="proyectos-grid">
 
-                <!--Proyecto 1-->
-                <div class="tarjeta-proyecto">
-                    <div class="proyecto-header">
-                        <span class="proyecto-icono">🔌</span>
-                        <div class="proyecto-links">
-                            <a href="https://github.com/figue22/fastapi-users-api" target="_blank">Github</a>
+                <!-- Proyecto 1 -->
+                <article class="tarjeta-proyecto">
+                    <div class="proyecto-media" data-proyecto="Relojería EE">
+                        <div class="proyecto-visor">
+                            <button class="proyecto-nav proyecto-nav-prev" type="button" aria-label="Imagen anterior de Relojería EE">&#10094;</button>
+                            <div class="proyecto-imagenes">
+                                <img class="proyecto-imagen activa" src="img/proyectos/relojeriaee-1.png" alt="Captura del proyecto Relojería EE 1" loading="lazy" decoding="async">
+                                <img class="proyecto-imagen" src="img/proyectos/relojeriaee-2.png" alt="Captura del proyecto Relojería EE 2" loading="lazy" decoding="async">
+                                <img class="proyecto-imagen" src="img/proyectos/relojeriaee-3.png" alt="Captura del proyecto Relojería EE 3" loading="lazy" decoding="async">
+                            </div>
+                            <button class="proyecto-nav proyecto-nav-next" type="button" aria-label="Imagen siguiente de Relojería EE">&#10095;</button>
+                        </div>
+                        <p class="proyecto-contador"><span class="proyecto-contador-actual">1</span> / <span class="proyecto-contador-total">3</span></p>
+                    </div>
+                    <div class="proyecto-cuerpo">
+                        <div class="proyecto-header">
+                            <span class="proyecto-icono">&#128717;</span>
+                            <div class="proyecto-links">
+                                <a href="https://github.com/figue22/relojeria-ee-tienda" target="_blank" rel="noopener">GitHub</a>
+                            </div>
+                        </div>
+                        <h3 class="proyecto-titulo">Relojería EE - Tienda virtual</h3>
+                        <p class="proyecto-descripcion">
+                            Desarrollo de plataforma de comercio electrónico con catálogo de productos, carrito de compras,
+                            gestión administrativa y pedidos mediante WhatsApp.
+                        </p>
+                        <div class="proyecto-tecnologias">
+                            <span class="tag-proyecto">Next.js</span>
+                            <span class="tag-proyecto">React</span>
+                            <span class="tag-proyecto">TypeScript</span>
+                            <span class="tag-proyecto">PostgreSQL</span>
+                            <span class="tag-proyecto">Neon</span>
                         </div>
                     </div>
-                    <h3 class="proyecto-titulo">API REST con FastAPI</h3>
-                    <p class="proyecto-descripcion">
-                         API para gestión de usuarios con autenticación JWT, 
-                        documentación automática con Swagger y base de datos PostgreSQL.
-                    </p>
-                    <div class="proyecto-tecnologias">
-                        <span class="tag-proyecto">Python</span>
-                        <span class="tag-proyecto">FastAPI</span>
-                        <span class="tag-proyecto">PostgreSQL</span>
-                    </div>
-                </div>
-                <!--Proyecto 2-->
-                <div class="tarjeta-proyecto">
-                    <div class="proyecto-header">
-                        <span class="proyecto-icono">🤖</span>
-                        <div class="proyecto-links">
-                            <a href="#" target="_blank">Github</a>
-                        </div>
-                    </div>
-                    <h3 class="proyecto-titulo">Script de automatización</h3>
-                    <p class="proyecto-descripcion">
-                         Script que extrae datos de múltiples fuentes, los procesa 
-                        y genera reportes en PDF de forma automática.
-                    </p>
-                    <div class="proyecto-tecnologias">
-                        <span class="tag-proyecto">Python</span>
-                        <span class="tag-proyecto">Pandas</span>
-                        <span class="tag-proyecto">Reportlab</span>
-                    </div>
-                </div>
+                </article>
 
-                 <!--Proyecto 3-->
-                <div class="tarjeta-proyecto">
-                    <div class="proyecto-header">
-                        <span class="proyecto-icono">📦</span>
-                        <div class="proyecto-links">
-                            <a href="#" target="_blank">Github</a>
+                <!-- Proyecto 2 -->
+                <article class="tarjeta-proyecto">
+                    <div class="proyecto-media" data-proyecto="AgroVision">
+                        <div class="proyecto-visor">
+                            <button class="proyecto-nav proyecto-nav-prev" type="button" aria-label="Imagen anterior de AgroVision">&#10094;</button>
+                            <div class="proyecto-imagenes">
+                                <img class="proyecto-imagen activa" src="img/proyectos/agrovision-1.png" alt="Captura del proyecto AgroVision 1" loading="lazy" decoding="async">
+                                <img class="proyecto-imagen" src="img/proyectos/agrovision-2.png" alt="Captura del proyecto AgroVision 2" loading="lazy" decoding="async">
+                                <img class="proyecto-imagen" src="img/proyectos/agrovision-3.png" alt="Captura del proyecto AgroVision 3" loading="lazy" decoding="async">
+                                <img class="proyecto-imagen" src="img/proyectos/agrovision-4.png" alt="Captura del proyecto AgroVision 4" loading="lazy" decoding="async">
+                            </div>
+                            <button class="proyecto-nav proyecto-nav-next" type="button" aria-label="Imagen siguiente de AgroVision">&#10095;</button>
+                        </div>
+                        <p class="proyecto-contador"><span class="proyecto-contador-actual">1</span> / <span class="proyecto-contador-total">4</span></p>
+                    </div>
+                    <div class="proyecto-cuerpo">
+                        <div class="proyecto-header">
+                            <span class="proyecto-icono">&#127793;</span>
+                            <div class="proyecto-links">
+                                <a href="https://github.com/figue22/agrovision-backend" target="_blank" rel="noopener">GitHub</a>
+                            </div>
+                        </div>
+                        <h3 class="proyecto-titulo">AgroVision - Plataforma agrícola con IA</h3>
+                        <p class="proyecto-descripcion">
+                            Solución digital que integra modelos predictivos para estimación de cultivos, sistema RAG para
+                            consultas técnicas y chatbot integrado con WhatsApp.
+                        </p>
+                        <div class="proyecto-tecnologias">
+                            <span class="tag-proyecto">NestJS</span>
+                            <span class="tag-proyecto">Python</span>
+                            <span class="tag-proyecto">FastAPI</span>
+                            <span class="tag-proyecto">PostgreSQL</span>
                         </div>
                     </div>
-                    <h3 class="proyecto-titulo">CLI Tool</h3>
-                    <p class="proyecto-descripcion">
-                         Herramienta de línea de comandos para gestionar tareas 
-                        del día a día como desarrollador, con persistencia en JSON.
-                    </p>
-                    <div class="proyecto-tecnologias">
-                        <span class="tag-proyecto">Python</span>
-                        <span class="tag-proyecto">Click</span>
-                        <span class="tag-proyecto">JSON</span>
-                    </div>
-                </div>
+                </article>
 
-                <!--Proyecto 4  -->
-                 <div class="tarjeta-proyecto">
-                    <div class="proyecto-header">
-                        <span class="proyecto-icono">📚</span>
-                        <div class="proyecto-links">
-                            <a href="https://github.com/figue22/API-TASKS" target="_blank">Github</a>
+                <!-- Proyecto 3 -->
+                <article class="tarjeta-proyecto">
+                    <div class="proyecto-media" data-proyecto="API REST de gestión de usuarios">
+                        <div class="proyecto-visor">
+                            <button class="proyecto-nav proyecto-nav-prev" type="button" aria-label="Imagen anterior de API REST de gestión de usuarios">&#10094;</button>
+                            <div class="proyecto-imagenes">
+                                <img class="proyecto-imagen activa" src="img/proyectos/api-1.png" alt="Captura del proyecto API REST de gestión de usuarios 1" loading="lazy" decoding="async">
+                                <img class="proyecto-imagen" src="img/proyectos/api-2.png" alt="Captura del proyecto API REST de gestión de usuarios 2" loading="lazy" decoding="async">
+                                <img class="proyecto-imagen" src="img/proyectos/api-3.png" alt="Captura del proyecto API REST de gestión de usuarios 3" loading="lazy" decoding="async">
+                                <img class="proyecto-imagen" src="img/proyectos/api-4.png" alt="Captura del proyecto API REST de gestión de usuarios 4" loading="lazy" decoding="async">
+                                <img class="proyecto-imagen" src="img/proyectos/api-5.png" alt="Captura del proyecto API REST de gestión de usuarios 5" loading="lazy" decoding="async">
+                            </div>
+                            <button class="proyecto-nav proyecto-nav-next" type="button" aria-label="Imagen siguiente de API REST de gestión de usuarios">&#10095;</button>
+                        </div>
+                        <p class="proyecto-contador"><span class="proyecto-contador-actual">1</span> / <span class="proyecto-contador-total">5</span></p>
+                    </div>
+                    <div class="proyecto-cuerpo">
+                        <div class="proyecto-header">
+                            <span class="proyecto-icono">&#128279;</span>
+                            <div class="proyecto-links">
+                                <a href="https://github.com/figue22/fastapi-users-api" target="_blank" rel="noopener">GitHub</a>
+                            </div>
+                        </div>
+                        <h3 class="proyecto-titulo">API REST de gestión de usuarios</h3>
+                        <p class="proyecto-descripcion">
+                            Desarrollo de API para administración de usuarios, autenticación mediante JWT, persistencia
+                            de datos y documentación automática de endpoints.
+                        </p>
+                        <div class="proyecto-tecnologias">
+                            <span class="tag-proyecto">Python</span>
+                            <span class="tag-proyecto">FastAPI</span>
+                            <span class="tag-proyecto">PostgreSQL</span>
+                            <span class="tag-proyecto">Swagger</span>
                         </div>
                     </div>
-                    <h3 class="proyecto-titulo">API para gestión de tareas</h3>
-                    <p class="proyecto-descripcion">
-                         API para gestión de tareas con operciones CRUD
-                    </p>
-                    <div class="proyecto-tecnologias">
-                        <span class="tag-proyecto">Python</span>
-                        <span class="tag-proyecto">FastAPI</span>
-                    </div>
-                </div>
+                </article>
 
+                <!-- Proyecto 4 -->
+                <article class="tarjeta-proyecto">
+                    <div class="proyecto-media" data-proyecto="ChatBot RAG">
+                        <div class="proyecto-visor">
+                            <button class="proyecto-nav proyecto-nav-prev" type="button" aria-label="Imagen anterior de ChatBot RAG">&#10094;</button>
+                            <div class="proyecto-imagenes">
+                                <img class="proyecto-imagen activa" src="img/proyectos/chatbot-1.png" alt="Captura del proyecto ChatBot RAG 1" loading="lazy" decoding="async">
+                                <img class="proyecto-imagen" src="img/proyectos/chatbot-2.png" alt="Captura del proyecto ChatBot RAG 2" loading="lazy" decoding="async">
+                                <img class="proyecto-imagen" src="img/proyectos/chatbot-3.png" alt="Captura del proyecto ChatBot RAG 3" loading="lazy" decoding="async">
+                                <img class="proyecto-imagen" src="img/proyectos/chatbot-4.png" alt="Captura del proyecto ChatBot RAG 4" loading="lazy" decoding="async">
+                            </div>
+                            <button class="proyecto-nav proyecto-nav-next" type="button" aria-label="Imagen siguiente de ChatBot RAG">&#10095;</button>
+                        </div>
+                        <p class="proyecto-contador"><span class="proyecto-contador-actual">1</span> / <span class="proyecto-contador-total">4</span></p>
+                    </div>
+                    <div class="proyecto-cuerpo">
+                        <div class="proyecto-header">
+                            <span class="proyecto-icono">&#129302;</span>
+                            <div class="proyecto-links">
+                                <a href="https://github.com/figue22/ChatBot-SistemasInteligentesI" target="_blank" rel="noopener">GitHub</a>
+                            </div>
+                        </div>
+                        <h3 class="proyecto-titulo">ChatBot RAG</h3>
+                        <p class="proyecto-descripcion">
+                            Chatbot RAG para resolver dudas sobre un contexto determinado, integrando recuperación de
+                            información y modelos de lenguaje.
+                        </p>
+                        <div class="proyecto-tecnologias">
+                            <span class="tag-proyecto">LangChain</span>
+                            <span class="tag-proyecto">Gemini</span>
+                            <span class="tag-proyecto">Ollama</span>
+                        </div>
+                    </div>
+                </article>
 
             </div>
         </div>
-       </section>
+    </section>
 
+<section id="certificados">
+        <div class="contenedor">
+            <h2 class="titulo-seccion">Certificados</h2>
+            <div class="certificados-carrusel">
+                <button class="carrusel-boton carrusel-anterior" id="certificadoAnterior" type="button" aria-label="Certificado anterior">&#10094;</button>
 
+                <div class="certificados-ventana">
+                    <article class="tarjeta-certificado activa">
+                        <div class="certificado-imagen-contenedor">
+                            <img class="certificado-imagen" src="img/certificados/certificado-1.png" alt="Certificado Técnico en programación de software - SENA" loading="lazy">
+                        </div>
+                        <div class="certificado-info">
+                            <h3 class="certificado-titulo">Técnico en programación de software</h3>
+                            <p class="certificado-emisor">SENA</p>
+                            <p class="certificado-fecha">2018 - 2020</p>
+                        </div>
+                    </article>
 
-       <!-- Seccion contacto-->
+                    <article class="tarjeta-certificado">
+                        <div class="certificado-imagen-contenedor">
+                            <img class="certificado-imagen" src="img/certificados/certificado-2.png" alt="Certificado Introducción a los PLC - SENA" loading="lazy">
+                        </div>
+                        <div class="certificado-info">
+                            <h3 class="certificado-titulo">Introducción a los PLC</h3>
+                            <p class="certificado-emisor">SENA</p>
+                            <p class="certificado-fecha">2026</p>
+                        </div>
+                    </article>
+                </div>
 
-       <section id="contacto">
+                <button class="carrusel-boton carrusel-siguiente" id="certificadoSiguiente" type="button" aria-label="Certificado siguiente">&#10095;</button>
+            </div>
+            <p class="certificados-contador" id="certificadosContador">1 / 2</p>
+        </div>
+    </section>
+
+    <!-- Sección contacto -->
+    <section id="contacto">
         <div class="contenedor">
             <h2 class="titulo-seccion">Contacto</h2>
             <p class="contacto-descripcion">
-                 ¿Tienes un proyecto en mente o quieres hablar sobre oportunidades? 
-                 Escríbeme.
+                ¿Tienes un proyecto en mente o quieres hablar sobre oportunidades?
+                Escríbeme.
             </p>
             <div class="contacto-links">
                 <div class="contacto-item" id="copiarCorreo" onclick="copiarCorreo()">
-                    📧 juanmanuelfigueroavalencia@gmail.com
+                    <span>&#9993; juanmanuelfigueroavalencia@gmail.com</span>
                     <span class="copiar-label" id="copiarLabel">copiar</span>
                 </div>
-                <a href="https://github.com/figue22" target="_blank" class="contacto-item">
-                    🐱 GitHub
+                <a href="https://wa.me/573207955342" target="_blank" rel="noopener" class="contacto-item">
+                    &#128172; WhatsApp
                 </a>
-
-                <a href="https://www.linkedin.com/in/juan-manuel-figueroa-valencia-039702419/" target="_blank" class="contacto-item">
-                    💼 LinkedIn
+                <a href="https://github.com/figue22" target="_blank" rel="noopener" class="contacto-item">
+                    &#128187; GitHub
                 </a>
+                <a href="https://www.linkedin.com/in/juan-manuel-figueroa-valencia-039702419/" target="_blank" rel="noopener" class="contacto-item">
+                    &#128101; LinkedIn
+                </a>
+                <div class="contacto-item">
+                    &#128205; Chinchiná, Caldas
+                </div>
             </div>
         </div>
-       </section>
+    </section>
 
-       <!-- Footer -->
-        <footer>
-            <p>Hecho con 🐍 Python en el corazón - 2026</p>
-        </footer>
+    <!-- Footer -->
+    <footer>
+        <p>Hecho con Python en el corazón - 2026</p>
+    </footer>
 
-        <script src="js/main.js"></script>
+    <!-- Lightbox proyectos -->
+    <div class="lightbox" id="lightboxProyecto" aria-hidden="true">
+        <div class="lightbox-contenido" role="dialog" aria-modal="true" aria-label="Vista de imagen del proyecto">
+            <button class="lightbox-cerrar" id="cerrarLightboxProyecto" type="button" aria-label="Cerrar">&times;</button>
+            <p class="lightbox-titulo" id="lightboxProyectoTitulo"></p>
+            <div class="lightbox-visor">
+                <button class="lightbox-nav lightbox-nav-prev" id="lightboxProyectoAnterior" type="button" aria-label="Imagen anterior">&#10094;</button>
+                <img class="lightbox-imagen" id="lightboxProyectoImagen" alt="" hidden>
+                <button class="lightbox-nav lightbox-nav-next" id="lightboxProyectoSiguiente" type="button" aria-label="Imagen siguiente">&#10095;</button>
+            </div>
+            <p class="lightbox-contador" id="lightboxProyectoContador"></p>
+        </div>
+    </div>
 
-
+    <script src="js/main.js"></script>
 </body>
 </html>

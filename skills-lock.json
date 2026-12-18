@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "impeccable": {
+      "commit": "df2eb04ab6bb1f6fc2b9f39c23012a027e6c6dc8",
+      "computedHash": "f14dbd6fe46476c9760ba948cee2cfc86b2c4288bf0d0ba8416acf7e139cd341",
+      "skillPath": "skills/impeccable/SKILL.md",
+      "source": "Josulo72/Ecoweb-desing",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
